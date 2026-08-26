@@ -1,0 +1,7 @@
+google-genai
+python-dotenv
+numpy
+scikit-learn
+pytest
+pyyaml
+streamlit
